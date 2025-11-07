@@ -1,0 +1,15 @@
+
+:root{--bg:#060b1a;--panel:#0f1724;--accent:#2563eb;--muted:#9aa4c4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#060b1a,#0b1220);color:#fff}
+nav{display:flex;justify-content:space-between;padding:14px 20px;background:rgba(10,15,40,0.8);border-bottom:1px solid #1f2744;align-items:center}
+.wrapper{max-width:1100px;margin:20px auto;padding:0 16px}
+.tabs{display:flex;gap:8px;margin-top:16px}
+.tabs button{padding:8px 12px;border-radius:8px;border:none;background:#0e142a;color:#bcd;cursor:pointer}
+.tabs button.active{background:var(--accent);color:#fff}
+.panel{background:#0b1733;padding:18px;border-radius:12px;margin-top:16px;max-width:720px}
+.form-row{display:flex;gap:8px;margin-bottom:10px}
+input,select,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#071028;color:#fff;min-width:0}
+.btn{background:var(--accent);padding:10px 14px;border-radius:10px;border:none;color:#fff;cursor:pointer}
+.small{color:#99a2c6;font-size:13px}
+footer{color:#95a0c8;text-align:center;margin-top:28px}
